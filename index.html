@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HCST Project</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="scrift.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="HCST Project home">
+        <img src="Himalaya-logo.jpeg" alt="" />
+        <span>HCST</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#gallery">Lab</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Enroll</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Learn. Innovate. Succeed.</p>
+        <h1>Build real IT skills in a focused, hands-on environment.</h1>
+        <p class="hero-copy">
+          HCST Project helps learners move from curiosity to confidence with practical training in web development,
+          networking, data, and cloud tools.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">Explore Programs</a>
+          <a class="btn btn-secondary" href="#contact">Request Info</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro" id="about">
+      <div class="container intro-grid">
+        <div>
+          <p class="section-kicker">About The Institute</p>
+          <h2>Modern training for students who want to create, troubleshoot, and lead.</h2>
+        </div>
+        <p>
+          The program combines guided lessons, lab practice, and portfolio projects so students can show what they know,
+          not just talk about it.
+        </p>
+      </div>
+    </section>
+
+    <section class="section feature-band">
+      <div class="container feature-grid">
+        <article class="feature">
+          <span>01</span>
+          <h3>Project-Based</h3>
+          <p>Build working websites, network diagrams, and deployment-ready assignments.</p>
+        </article>
+        <article class="feature">
+          <span>02</span>
+          <h3>Career Focused</h3>
+          <p>Practice interviews, resumes, and portfolio reviews alongside the technical curriculum.</p>
+        </article>
+        <article class="feature">
+          <span>03</span>
+          <h3>Mentor Led</h3>
+          <p>Learn with clear feedback, smaller groups, and practical support from experienced instructors.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section programs" id="programs">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Programs</p>
+          <h2>Choose a track and start building.</h2>
+        </div>
+
+        <div class="program-grid">
+          <article class="program-card">
+            <img src="coding.jpg" alt="Code on a computer screen" />
+            <div>
+              <p class="tag">12 Weeks</p>
+              <h3>Web Development</h3>
+              <p>HTML, CSS, JavaScript, responsive design, and deployment basics.</p>
+            </div>
+          </article>
+
+          <article class="program-card">
+            <img src="network.jpg" alt="Connected computers in a digital network" />
+            <div>
+              <p class="tag">10 Weeks</p>
+              <h3>Computer Networking</h3>
+              <p>Network foundations, troubleshooting, security basics, and lab practice.</p>
+            </div>
+          </article>
+
+          <article class="program-card">
+            <img src="laptop.jpg" alt="Laptop workspace for technology learning" />
+            <div>
+              <p class="tag">8 Weeks</p>
+              <h3>IT Essentials</h3>
+              <p>Hardware, software, operating systems, support workflows, and documentation.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lab" id="gallery">
+      <div class="container lab-grid">
+        <div class="lab-copy">
+          <p class="section-kicker">Student Lab</p>
+          <h2>Practice with real tools, real screens, and real deliverables.</h2>
+          <p>
+            Each cohort works through guided exercises and independent builds, creating proof of skill that can be used
+            in interviews and college applications.
+          </p>
+          <a class="text-link" href="#contact">Ask about the next cohort</a>
+        </div>
+        <div class="image-stack" aria-label="Learning environment gallery">
+          <img src="student.png" alt="Student coding at a desk" />
+          <img src="image1.jpg" alt="Technology classroom work" />
+          <img src="image2.jpg" alt="Computer learning activity" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section outcomes">
+      <div class="container outcomes-grid">
+        <div>
+          <strong>95%</strong>
+          <span>hands-on coursework</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>focused learning tracks</span>
+        </div>
+        <div>
+          <strong>1:1</strong>
+          <span>project feedback</span>
+        </div>
+        <div>
+          <strong>2026</strong>
+          <span>new cohort enrollment</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home">
+          <img src="Himalaya-logo.jpeg" alt="" />
+          <span>HCST</span>
+        </a>
+        <p>Practical technology education for students ready to build useful skills.</p>
+      </div>
+      <div>
+        <h2>Ready to start?</h2>
+        <p>Send a message to learn about schedules, seats, and program options.</p>
+      </div>
+      <form class="contact-form" aria-label="Contact form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Program
+          <select name="program">
+            <option>Web Development</option>
+            <option>Computer Networking</option>
+            <option>IT Essentials</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit">Submit Request</button>
+      </form>
+    </div>
+  </footer>
+</body>
+</html>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>HCST Project</h2>
+            <p>
+                HCST Project is an educational website designed to help students
+                learn Web Development, Networking, Database, and other IT skills.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">🏠 Home</a></li>
+                <li><a href="#about">ℹ About</a></li>
+                <li><a href="#programs">📚 Programs</a></li>
+                <li><a href="#gallery">🖥 Lab</a></li>
+                <li><a href="#contact">📞 Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Developer Contact</h3>
+            <p>👤 <strong>Jalwa Ali</strong></p>
+            <p>📧 jalwaali619@gmail.com</p>
+            <p>📞 +92 347 9406611</p>
+            <p>📍 Pakistan</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="footer-bottom">
+        <p>© 2026 HCST Project | Designed & Developed by <strong>Jalwa Ali</strong>. All Rights Reserved.</p>
+    </div>
+
+</footer>
